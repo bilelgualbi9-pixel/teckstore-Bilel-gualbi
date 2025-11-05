@@ -20,6 +20,19 @@ Arborescence minimale
 └─ README.md
 ```
 
+Wireframe
+┌─────────────────────────────────────┐
+│ <header> TECHSTORE                  │
+│ <nav> Accueil | Produits            │
+├─────────────────────────────────────┤
+│ <main>                              │
+│ <section> Bienvenue                 │
+│ <section> Nos produits phares       │
+│ <article> Produit 1                 │
+│ <article> Produit 2                 │
+├─────────────────────────────────────┤
+│ <footer> © 2025 TechStore           │
+└─────────────────────────────────────┘
 Conseils
 - Ouvrez `index.html` avec Live Server.
 
